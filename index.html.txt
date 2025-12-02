@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>🔍 Gadget Link Finder - Insta Store</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Chat Header -->
+        <div class="chat-header">
+            <div class="bot-avatar">
+                <i class="fas fa-robot"></i>
+            </div>
+            <div class="header-text">
+                <h3>Gadget Finder Bot</h3>
+                <p>Online • Insta Store Assistant</p>
+            </div>
+        </div>
+
+        <!-- Chat Messages -->
+        <div class="chat-container" id="chatBox">
+            <div class="message bot-message">
+                <div class="message-content">
+                    <i class="fas fa-robot"></i>
+                    <div class="text">
+                        <strong>👋 Welcome to Insta Gadget Store!</strong><br>
+                        Enter the product code I mentioned in the video<br>
+                        Example: <code>gr0</code>, <code>gr1</code>, <code>gr2</code>
+                    </div>
+                </div>
+                <div class="time">Just now</div>
+            </div>
+        </div>
+
+        <!-- Input Area -->
+        <div class="input-area">
+            <input type="text" 
+                   id="userInput" 
+                   placeholder="Type product code here (e.g., gr0)..."
+                   autocomplete="off">
+            <button onclick="findProduct()" id="sendBtn">
+                <i class="fas fa-paper-plane"></i> Get Link
+            </button>
+        </div>
+
+        <!-- Loading Spinner -->
+        <div id="loading" class="loading" style="display: none;">
+            <div class="spinner"></div>
+            <p>Finding your product...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
